@@ -19,7 +19,7 @@ const Hero: React.FC = () => {
       {/* Smoke/Texture Effect (CSS + SVG) - Replaced palm trees with abstract smoke */}
       <div className="absolute inset-0 pointer-events-none opacity-20 bg-[url('https://images.unsplash.com/photo-1536412597336-d44a23f11902?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center mix-blend-overlay"></div>
 
-      <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
+      <div className="relative z-10 text-center px-4 max-w-5xl mx-auto pt-32">
         <h1 className="font-display text-7xl md:text-9xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-br from-white via-neon-pink to-neon-purple drop-shadow-[0_0_15px_rgba(255,45,149,0.5)]">
           HIBACHI HEAT
           <br />
